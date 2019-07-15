@@ -2,7 +2,7 @@ Database tables info
 
 ## Users
 
-## Lobby
+## Lobbies
 
 ## Scores
 
